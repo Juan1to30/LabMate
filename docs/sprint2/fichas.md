@@ -39,8 +39,8 @@
 
 
 ## Aritz
--Procesador: Intel 7 12700H
--RAM: 16 GB
--Tarjeta gráfica: Intel UHD graphics
--Discos: SSD de 512GB
--Sistema operativo: Windows 11
+- Procesador: Intel Core i7-11850H (11.ª gen), 2,50 GHz, 8 núcleos / 16 hilos
+- RAM: 16 GB (15,7 GB utilizables)
+- Tarjeta gráfica (y cuánta VRAM): Intel UHD Graphics integrada, sin VRAM propia (usa la RAM)
+- Sistema operativo: Windows 11
+- RAM usada sin hacer nada: 11,6 GB (74 %) con programas abiertos
