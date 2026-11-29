@@ -39,8 +39,7 @@
 
 
 ## Aritz
-###Portatil (del colegio)
--Procesador. Intel 7 12700H
+-Procesador: Intel 7 12700H
 -RAM: 16 GB
 -Tarjeta gráfica: Intel UHD graphics
 -Discos: SSD de 512GB
