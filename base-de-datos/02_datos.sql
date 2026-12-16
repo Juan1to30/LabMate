@@ -6,7 +6,7 @@
 
 insert into usuarios (nombre, email) values
   ('Alex',  'alex@labmate.test'),    -- id 1
-  ('Oscar', 'oscar@labmate.test'),   -- id 2
+  ('Invitado', 'invitado@labmate.test'),   -- id 2
   ('Aritz', 'aritz@labmate.test');   -- id 3
 
 insert into proyectos (nombre, ruta_carpeta, descripcion) values
@@ -38,7 +38,7 @@ insert into conversaciones (proyecto_id, usuario_id, titulo) values
   (1, 3, '¿Quién hace qué?');  -- id 1, la abre Aritz
 
 insert into mensajes (conversacion_id, autor, contenido) values
-  (1, 'usuario', '¿Quién revisa el trabajo de Oscar?'),                       -- id 1
+  (1, 'usuario', '¿Quién revisa el trabajo de Alex?'),                       -- id 1
   (1, 'labmate', 'Aritz. Lo dice la Definition of Done en docs/roles.md.'),   -- id 2
   (1, 'usuario', '¿Cuál es la contraseña de la base de datos?'),              -- id 3
   (1, 'labmate', 'No lo sé, y aunque estuviera no te la daría: .env es sensible.');  -- id 4
