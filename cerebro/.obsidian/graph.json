@@ -1,0 +1,72 @@
+{
+    "collapse-filter":  true,
+    "search":  "",
+    "hideUnresolved":  false,
+    "collapse-color-groups":  true,
+    "collapse-display":  true,
+    "collapse-forces":  true,
+    "close":  false,
+    "colorGroups":  [
+                        {
+                            "query":  "path:00-inicio",
+                            "color":  {
+                                          "a":  1,
+                                          "rgb":  16098851
+                                      }
+                        },
+                        {
+                            "query":  "path:10-equipo",
+                            "color":  {
+                                          "a":  1,
+                                          "rgb":  4886754
+                                      }
+                        },
+                        {
+                            "query":  "path:20-sprints",
+                            "color":  {
+                                          "a":  1,
+                                          "rgb":  8311585
+                                      }
+                        },
+                        {
+                            "query":  "path:30-sesiones",
+                            "color":  {
+                                          "a":  1,
+                                          "rgb":  12390624
+                                      }
+                        },
+                        {
+                            "query":  "path:40-conceptos",
+                            "color":  {
+                                          "a":  1,
+                                          "rgb":  5301186
+                                      }
+                        },
+                        {
+                            "query":  "path:50-decisiones",
+                            "color":  {
+                                          "a":  1,
+                                          "rgb":  13632027
+                                      }
+                        },
+                        {
+                            "query":  "path:60-buzon",
+                            "color":  {
+                                          "a":  1,
+                                          "rgb":  16312092
+                                      }
+                        }
+                    ],
+    "scale":  1,
+    "centerStrength":  0.35,
+    "showTags":  false,
+    "showArrow":  false,
+    "lineSizeMultiplier":  0.6,
+    "showOrphans":  false,
+    "linkStrength":  1,
+    "textFadeMultiplier":  0,
+    "nodeSizeMultiplier":  1.6,
+    "showAttachments":  false,
+    "linkDistance":  180,
+    "repelStrength":  14
+}

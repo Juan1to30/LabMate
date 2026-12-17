@@ -1,0 +1,6 @@
+# Obsidian: colores y plugin se comparten; la disposicion de ventanas es de cada uno
+**/.obsidian/workspace*.json
+
+# Python
+__pycache__/
+*.pyc
